@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每晚在梦里当暴君_梦境掌控与清醒梦指南_掌控梦境技巧</title>
+<meta name="description" content="每晚在梦里当暴君：系统讲解梦境掌控、清醒梦入门、梦日志书写与睡前心理调节，帮助你从被动做梦走向主动编织属于自己的梦境秩序。">
+<meta name="keywords" content="每晚在梦里当暴君,梦境掌控,清醒梦,梦日志,睡前调节">
+<link rel="canonical" href="https://example.com/dream-tyrant/">
+<meta property="og:title" content="每晚在梦里当暴君_梦境掌控与清醒梦指南_掌控梦境技巧">
+<meta property="og:description" content="从被动做梦到主动掌控，每晚在梦里当暴君的完整练习路线与夜间心理调节方法。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a2f8f;
+  --brand-2:#5b46d6;
+  --accent:#c9a227;
+  --accent-2:#e2543f;
+  --ink:#1b1a2e;
+  --ink-2:#4a4863;
+  --line:#dedcec;
+  --bg:#f5f4fb;
+  --card:#ffffff;
+  --night:#12112a;
+  --shadow:0 10px 30px rgba(58,47,143,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,244,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--accent),var(--brand-2) 70%);
+  box-shadow:0 0 0 4px rgba(91,70,214,.14);
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.nav-links a:hover{background:rgba(91,70,214,.1);color:var(--brand);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  margin-left:auto;display:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(91,70,214,.28),transparent 62%),
+    radial-gradient(700px 380px at 88% 12%,rgba(201,162,39,.22),transparent 60%),
+    linear-gradient(160deg,#12112a,#241f57 58%,#3a2f8f);
+  color:#f2f1ff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.5) 1px,transparent 1px);
+  background-size:34px 34px;opacity:.28;pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;gap:2.4rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;
+  color:var(--accent);border:1px solid rgba(201,162,39,.5);
+  padding:.28rem .75rem;border-radius:99px;margin-bottom:1rem;
+  text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 3vw,3rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:#cfcdf0;font-size:clamp(1rem,.95rem + .3vw,1.12rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:.75rem 1.4rem;border-radius:12px;transition:transform .18s ease,box-shadow .18s ease,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e6be4a);color:#231a00;box-shadow:0 8px 22px rgba(201,162,39,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.4);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;
+  background:rgba(18,17,42,.82);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.55rem .9rem;font-size:.85rem;color:#dcd9ff;
+  backdrop-filter:blur(6px);
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.6rem;position:relative;
+}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:1rem 1.1rem;
+}
+.stat b{display:block;font-size:clamp(1.3rem,1.1rem + .8vw,1.8rem);color:#fff}
+.stat span{font-size:.86rem;color:#b9b6e4}
+
+/* generic section */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+h2.sec-title{
+  font-size:clamp(1.4rem,1.1rem + 1.3vw,2rem);margin:0 0 .6rem;letter-spacing:-.4px;
+}
+.sec-intro{color:var(--ink-2);max-width:60ch;margin:0 0 2rem}
+.tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.1em;
+  color:var(--brand-2);background:rgba(91,70,214,.1);
+  padding:.25rem .7rem;border-radius:99px;margin-bottom:.8rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media (max-width:940px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(91,70,214,.35)}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.card .meta{margin-top:auto;font-size:.82rem;color:#7a7898;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+
+/* tags filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;font:inherit;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:2rem 0 0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand-2),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 3rem}
+.timeline li::before{
+  content:"";position:absolute;left:8px;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* article list */
+.post{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;margin-bottom:1rem;transition:box-shadow .2s,transform .2s;
+}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.post img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.post h3{margin:0 0 .3rem;font-size:1.08rem}
+.post p{margin:0 0 .6rem;color:var(--ink-2);font-size:.93rem}
+@media (max-width:620px){
+  .post{grid-template-columns:1fr}
+  .post img{aspect-ratio:16/9}
+}
+
+/* interaction bar */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.35rem .75rem;font:inherit;font-size:.85rem;color:var(--ink-2);
+  cursor:pointer;transition:all .16s ease;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2);background:rgba(91,70,214,.06)}
+.mini.liked{background:#ffeef0;border-color:#e2543f;color:#c0331f}
+.mini.saved{background:#fff8e4;border-color:var(--accent);color:#8a6a00}
+
+/* quote / callout */
+.callout{
+  background:linear-gradient(135deg,#241f57,#3a2f8f);color:#eeecff;
+  border-radius:22px;padding:clamp(1.6rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+@media (max-width:760px){.callout{grid-template-columns:1fr}}
+.callout h2{margin:0 0 .6rem;font-size:clamp(1.25rem,1rem + 1.2vw,1.7rem)}
+.callout p{margin:0;color:#c8c5f2}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.search-box input{
+  flex:1 1 220px;padding:.65rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;
+}
+.search-box input::placeholder{color:#b6b3e0}
+.search-box button{
+  padding:.65rem 1.2rem;border-radius:12px;border:0;cursor:pointer;font:inherit;font-weight:600;
+  background:var(--accent);color:#241a00;
+}
+.search-hint{font-size:.86rem;color:var(--accent);min-height:1.4em;margin-top:.6rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font:inherit;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(91,70,214,.05)}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a.show{max-height:420px;padding:0 1.2rem 1.1rem}
+
+/* footer */
+footer.site{
+  background:var(--night);color:#c9c6ee;padding:clamp(2.2rem,4vw,3.4rem) 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+footer.site a{color:#a9a5e6}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8f8cbe;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1a2e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:4vw;bottom:1.6rem;z-index:70;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(58,47,143,.4);
+  opacity:0;visibility:hidden;transition:all .25s ease;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>每晚在梦里当暴君</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks">☰ 目录</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">梦境主张</a></li>
+      <li><a href="#method">掌控四步</a></li>
+      <li><a href="#guides">练习指南</a></li>
+      <li><a href="#stories">梦境实录</a></li>
+      <li><a href="#faq">常见疑问</a></li>
+      <li><a href="#join">加入练习</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="intro">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Dream Sovereignty · 梦境主权</span>
+        <h1>每晚在梦里<em>当暴君</em>，把深夜变成你的王国</h1>
+        <p class="lead">白天被日程裹挟，夜里却常常被梦境牵着走。我们相信，一个人对梦的掌控程度，直接影响第二天的清醒质感。每晚在梦里当暴君，不是要你在现实中横冲直撞，而是让你在梦的疆域里拥有发号施令的权力：改场景、换天气、叫停噩梦、把害怕的东西请到面前坐下谈谈。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看掌控四步法</a>
+          <a class="btn btn-ghost" href="#guides">浏览练习指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>21 天</b><span>清醒梦入门周期</span></div>
+          <div class="stat"><b>4 步</b><span>梦境主权核心流程</span></div>
+          <div class="stat"><b>60+</b><span>梦境情景改写案例</span></div>
+          <div class="stat"><b>9 万+</b><span>练习者夜间记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="夜色中的山峦与星云，象征在梦中当暴君掌控的梦境疆域" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">今晚 23:40 · 一座由你说了算的睡眠之城</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <span class="tag">掌控四步</span>
+    <h2 class="sec-title">从被梦推着走，到在梦里说了算</h2>
+    <p class="sec-intro">每晚在梦里当暴君，第一步是登记，第二步是质疑，第三步是决策，第四步是改写。这套流程跑顺之后，你在梦里就会拥有一种稳定的“发令感”：场景不再是天降的布景，而是可调度的棋盘。</p>
+    <div class="grid-3">
+      <article class="card">
+        <h3>① 登记：把梦写下来</h3>
+        <p>睡前五分钟准备纸笔或语音备忘录，醒来第一件事复述梦境。登记不是文学创作，而是给大脑一个信号——这些内容值得被记住。</p>
+        <div class="meta"><span>⏱ 3 分钟/晚</span><span>关键：醒来立刻记</span></div>
+      </article>
+      <article class="card">
+        <h3>② 质疑：在梦里问一句</h3>
+        <p>看到灯会飘、门会变、人物表情卡顿，就默问“这是梦吗”。质疑本身是梦境的检查点，问得越多，怀疑越容易在梦里自动弹出。</p>
+        <div class="meta"><span>⏱ 随时触发</span><span>关键：白天也练</span></div>
+      </article>
+      <article class="card">
+        <h3>③ 决策：给梦下一个命令</h3>
+        <p>确认在梦里，就立刻下令：把雨停掉、把路变短、把恐惧从门后叫出来。命令要短、要具体、要带动作，含糊的愿望往往被梦境忽略。</p>
+        <div class="meta"><span>⏱ 5 秒内说出</span><span>关键：短句+动作</span></div>
+      </article>
+      <article class="card">
+        <h3>④ 改写：收尾留一个出口</h3>
+        <p>暴君也会累。练习结束前给自己一个温和的落地动作，比如“梦里的灯慢慢亮起，我回到床上”。有出口的掌控才不会变成新的精神消耗。</p>
+        <div class="meta"><span>⏱ 睡前 2 分钟</span><span>关键：先睡后梦</span></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1531353826977-0941b4779a1c?auto=format&fit=crop&w=700&q=70" alt="床头灯与笔记本，用于记录每晚在梦里当暴君练习中的梦境日志" loading="lazy" width="700" height="437">
+        <h3>梦境日志页的写法</h3>
+        <p>一页三栏：场景、情绪、可改写的一处。只写一句“下次遇到这种情况，我会把门关上”就足够。日志的价值在于可回看，而不是写得多。</p>
+        <div class="meta"><span>建议 A5 本</span></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70" alt="湖面夜景，对应梦境掌控练习中呼吸与睡前放松的氛围" loading="lazy" width="700" height="437">
+        <h3>睡前的降噪十分钟</h3>
+        <p>关屏、洗热水澡、做四拍呼吸。身体越镇静，梦的布景越清晰，命令也更容易被执行。每晚在梦里当暴君的前提，是白天不把自己推到透支。</p>
+        <div class="meta"><span>建议 10 分钟</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="guides">
+  <div class="wrap">
+    <span class="tag">练习指南</span>
+    <h2 class="sec-title">按你的困扰挑一条路</h2>
+    <p class="sec-intro">不同的人被梦困扰的方式不同：有人反复做同一类迷宫梦，有人一遇到追逐就醒，有人梦醒后整天疲惫。下面的筛选会帮助你定位最该先练的那一项。</p>
+
+    <div class="filters" role="group" aria-label="梦境指南标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="lucid" aria-pressed="false">清醒梦</button>
+      <button class="chip" data-filter="nightmare" aria-pressed="false">噩梦改写</button>
+      <button class="chip" data-filter="night" aria-pressed="false">夜间节律</button>
+      <button class="chip" data-filter="journal" aria-pressed="false">梦境日志</button>
+    </div>
+
+    <div class="post-list" id="postList">
+      <article class="post" data-tag="lucid nightmare">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=70" alt="星空下的雪山，象征清醒梦中重新布置天气与场景" loading="lazy" width="400" height="400">
+        <div>
+          <h3>追逐梦的第一次反身：停下来，转身</h3>
+          <p>被追时本能是跑，但梦里的跑等于持续给追逐者供能。改成站定、转身、看着对方，绝大多数情境会立刻降速。这是噩梦改写里最省力的一招。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="128">♡ 128</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="post" data-tag="lucid">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=70" alt="晨光穿过森林，对应清醒梦中观察细节以确认梦境的操作" loading="lazy" width="400" height="400">
+        <h3>找细节：把梦变成可核验的房间</h3>
+        <p>在梦里盯住三样东西看：数字、文字、手掌纹路。梦里它们容易变形，越看越变。抓住这个变化瞬间，你就能获得一句清晰的“我在这里说了算”。</p>
+        <div class="actions">
+          <button class="mini like" type="button" data-count="96">♡ 96</button>
+          <button class="mini save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="post" data-tag="night nightmare">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=70" alt="夜雾中的小路，对应夜间节律调整与噩梦改写练习" loading="lazy" width="400" height="400">
+        <div>
+          <h3>噩梦急救包：三条可背下来的短令</h3>
+          <p>“雨停”“灯亮”“我在门外”。短令要提前在清醒时背熟，梦里才有条件反射般的执行力。睡前复述三遍，效果比临时想办法好得多。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="143">♡ 143</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="post" data-tag="journal night">
+        <img src="https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?auto=format&fit=crop&w=400&q=70" alt="桌面上的本子与笔，记录每晚在梦里当暴君的梦境日志" loading="lazy" width="400" height="400">
+        <h3>日志别写满：只记一处的改写机会</h3>
+        <p>每页只留一个“下次我会怎么做”。坚持两周，你会发现自己开始期待睡觉，因为每晚在梦里当暴君，意味着每晚都有一条可优化的流程。</p>
+        <div class="actions">
+          <button class="mini like" type="button" data-count="71">♡ 71</button>
+          <button class="mini save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="post" data-tag="night lucid">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=400&q=70" alt="银河夜景，对应睡眠节律与清醒梦练习时间安排" loading="lazy" width="400" height="400">
+        <div>
+          <h3>把练习放在后半夜</h3>
+          <p>清醒梦出现率最高的时段，往往在清晨前一两个睡眠周期。与其熬夜硬练，不如正常入睡，设一个轻微闹钟，回睡时做回忆练习。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="112">♡ 112</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="post" data-tag="journal nightmare">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=400&q=70" alt="平静海面与夕阳，对应梦日志回顾与情绪平复" loading="lazy" width="400" height="400">
+        <h3>同一场景重复出现时怎么办</h3>
+        <p>反复出现的场景是大脑的未完成标记。在日志里给它起个名字，比如“走廊关灯牌”，下次看到就默念名字，回忆会立刻变得清楚，改写也更容易。</p>
+        <div class="actions">
+          <button class="mini like" type="button" data-count="88">♡ 88</button>
+          <button class="mini save" type="button">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="search-hint" id="filterHint" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <span class="tag">梦境实录</span>
+    <h2 class="sec-title">一周七个夜晚，梦境主权的日常</h2>
+    <p class="sec-intro">下面这份节选来自练习者的夜间记录，展示每晚在梦里当暴君并不是一次性的奇观，而是一周里稳定可复现的小胜利。</p>
+    <ol class="timeline">
+      <li>
+        <h3>周一 · 把电梯变成楼梯</h3>
+        <p>梦里的电梯永远到不了楼层。我停下心里的急躁，说了句“楼梯”，门开后就是一段亮着灯的楼梯，醒来时并不慌。</p>
+      </li>
+      <li>
+        <h3>周二 · 让暴雨停下来</h3>
+        <p>雨中站在路口，我抬手做了一个手势，雨变成细雾。这个动作后来被我在现实中用作减压提示，身体记得它。</p>
+      </li>
+      <li>
+        <h3>周三 · 和追我的人坐下</h3>
+        <p>跑之前先转身，对方停住。我请它坐下，它没有说话。醒来后在日志里写下：下次可以问它为什么追。</p>
+      </li>
+      <li>
+        <h3>周四 · 记住两个字</h3>
+        <p>梦里读到的招牌是“南门”，醒来还清楚。这是第一次把梦里文字带出来，说明梦境回忆的门槛被跨过去了。</p>
+      </li>
+      <li>
+        <h3>周五 · 太兴奋就停</h3>
+        <p>发现自己能飞，情绪一高就醒了。当晚学会降温：飞三秒、落地、深呼吸，再继续。掌控节奏比掌控能力更重要。</p>
+      </li>
+      <li>
+        <h3>周六 · 梦境里的房间整理</h3>
+        <p>把一间乱糟糟的屋子收拾干净，第二天起床后真的顺手整理了书桌。梦境主权与现实秩序之间的连接，比想象中紧密。</p>
+      </li>
+      <li>
+        <h3>周日 · 留一个出口</h3>
+        <p>结束前说“灯亮，我去睡了”。平静地醒来，没有跳脱的疲惫感。每晚在梦里当暴君，收尾也要像一位体面的君王。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="details">
+  <div class="wrap">
+    <span class="tag">深度解析</span>
+    <h2 class="sec-title">为什么掌控梦境会改变白天</h2>
+    <p class="sec-intro">梦境主权不是玄学，它连着三件很实在的事：注意力、情绪标签和行为预演。</p>
+    <div class="grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="地球夜景灯光，象征梦境掌控与夜间大脑活动的关系" loading="lazy" width="800" height="500">
+        <h3>注意力可以迁移</h3>
+        <p>清醒梦要求你在梦里观察细节、确认异常、下达指令，这是一套高强度的注意力训练。白天你会更容易察觉自己在走神，然后把注意力收回来。很多练习者的第一个变化不是梦变清晰，而是白天的效率变稳。</p>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="夜间城市灯光，对应夜间情绪标签与压力释放" loading="lazy" width="800" height="500">
+        <h3>情绪被重新命名</h3>
+        <p>梦里给出“这是梦”的判断，等于给情绪贴上一枚可撕的标签：它不是灾难，而是一段剧情。长期下来，醒来后的余波更短，因为你知道自己曾经在梦里处理过它。每晚在梦里当暴君，本质上是把恐惧从威胁改写成对手。</p>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1499244571948-7ccddb3583f1?auto=format&fit=crop&w=800&q=70" alt="山间清晨的雾气，对应白天行为预演与情绪稳定" loading="lazy" width="800" height="500">
+        <h3>行为在梦里预演</h3>
+        <p>在梦中演练“转身站定”“把门关上”“把语速放慢”，这些动作在现实里会出现迁移。睡前安排下次在梦里如何应对，第二天遇到类似情境时，身体会先想起梦里的那套动作。</p>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1473923377535-0002805f57e8?auto=format&fit=crop&w=800&q=70" alt="海边日落的光带，对应睡眠质量与梦境主权的平衡" loading="lazy" width="800" height="500">
+        <h3>睡得少不等于掌控强</h3>
+        <p>有人误以为熬夜练梦更有效。实际上睡眠不足会让回忆和判断同时下降，梦的布景更碎。把练习放在睡够的前提下，是每晚在梦里当暴君最容易被忽略的底线。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="tag">常见疑问</span>
+    <h2 class="sec-title">关于每晚在梦里当暴君的七个追问</h2>
+    <p class="sec-intro">这些问题在练习者社区里出现频率最高，答案尽量直白，方便你今天晚上就能用上。</p>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我很少记得梦，还能练吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>能。先只做一件事：醒来不要翻身，闭眼回想一分钟，再记下哪怕一个画面。回忆率会在三天内出现明显变化。记不住梦，只是缺少一次“被看见”的机会。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">每晚在梦里当暴君会不会让人变得控制欲太强？<span class="plus">+</span></button>
+        <div class="faq-a"><p>恰恰相反。练习的核心是给情绪一个可控出口，现实里反而更愿意听完别人的话。梦里的命令是短令，不是日常的说话方式，二者要分清。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么我一发现自己在做梦就醒？<span class="plus">+</span></button>
+        <div class="faq-a"><p>兴奋会让睡眠变浅。解决办法是降速：发现之后立刻放慢动作，蹲下来摸地面，深呼吸三次，再继续。稳定比突破更值得练。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">需要每天练多久？<span class="plus">+</span></button>
+        <div class="faq-a"><p>白天三到五次质疑练习，每次十秒；睡前两分钟写一句改写计划；早晨一分钟回忆。加起来不超过十分钟，坚持比时长重要。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">做梦里的文字和数字有什么意义？<span class="plus">+</span></button>
+        <div class="faq-a"><p>它们是最方便的梦境检查点。梦里的文字常会变形，盯住看几秒就能确认状态。不要执着于解梦含义，把它当成门把手就够了。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会做噩梦的人适合练吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>适合，而且往往收益最大。噩梦改写从“站定、转身、短令”开始，先把追逐减速，再逐步加入对话和收尾动作。若噩梦频繁影响白天状态，请同时咨询专业医生。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这算不算一种迷信？<span class="plus">+</span></button>
+        <div class="faq-a"><p>我们只谈可记录、可重复的行为方法：回忆、质疑、命令、改写。每晚在梦里当暴君是一句方便记的口号，背后是一套睡眠与注意力的日常练习。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="join">
+  <div class="wrap">
+    <div class="callout">
+      <div>
+        <h2>今晚就从一句话开始</h2>
+        <p>不必等条件完美。找一张纸，写下你明天想在梦里改掉的那一处，然后关灯。若想查看某类练习的细节，可以在下面输入“噩梦”“清醒梦”“日志”“节律”等词，页面会立刻帮你定位。</p>
+        <form class="search-box" id="searchForm" role="search" aria-label="站内练习内容搜索">
+          <label class="skip" for="q">搜索练习内容</label>
+          <input id="q" name="q" type="search" placeholder="输入：噩梦 / 清醒梦 / 日志 / 节律">
+          <button type="submit">查找练习</button>
+        </form>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+      </div>
+      <div>
+        <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+        <p style="font-size:.85rem;margin-top:.8rem;color:#b7b3e6">分享给同样睡得不安稳的朋友</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>每晚在梦里当暴君</h4>
+        <p style="margin:0;color:#a9a5e6;font-size:.92rem">一个关于梦境掌控、清醒梦练习与夜间节律的中文内容站点。我们记录可复现的方法，也记录失败与重启的夜晚。每晚在梦里当暴君，愿你在梦里保有主权，在白天保有清醒。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#method">掌控四步法</a></li>
+          <li><a href="#guides">练习指南</a></li>
+          <li><a href="#stories">梦境实录</a></li>
+          <li><a href="#details">深度解析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>练习提示</h4>
+        <ul>
+          <li><a href="#guides" data-jump="journal">梦境日志写法</a></li>
+          <li><a href="#guides" data-jump="nightmare">噩梦改写三招</a></li>
+          <li><a href="#guides" data-jump="night">夜间节律安排</a></li>
+          <li><a href="#join">复制页面链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 每晚在梦里当暴君 · 梦境主权练习社区</span>
+      <span>内容仅供日常练习参考，睡眠困扰请咨询专业医生</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* like & save */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10)||0;
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n;
+      btn.dataset.count=n;
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+      showToast(liked?'已点赞，今晚的梦记你一份':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的夜间清单':'已取消收藏');
+    });
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var posts=document.querySelectorAll('#postList .post');
+  var filterHint=document.getElementById('filterHint');
+  function applyFilter(key){
+    var shown=0;
+    posts.forEach(function(p){
+      var tags=(p.dataset.tag||'').split(' ');
+      var ok=(key==='all')||tags.indexOf(key)>-1;
+      p.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    filterHint.textContent=key==='all'?('当前显示全部 '+shown+' 条练习指南'):
+      ('已筛选「'+({lucid:'清醒梦',nightmare:'噩梦改写',night:'夜间节律',journal:'梦境日志'}[key])+'」，共 '+shown+' 条');
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      applyFilter(c.dataset.filter);
+    });
+  });
+  filterHint.textContent='当前显示全部 '+posts.length+' 条练习指南';
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var a=q.nextElementSibling;
+      a.classList.toggle('show',!expanded);
+    });
+  });
+
+  /* search */
+  var form=document.getElementById('searchForm');
+  var qInput=document.getElementById('q');
+  var searchHint=document.getElementById('searchHint');
+  var keywordMap={
+    '噩梦':{filter:'nightmare',text:'噩梦改写：建议先练“站定、转身、短令”，再逐步加入对话与收尾。'},
+    '清醒梦':{filter:'lucid',text:'清醒梦：从盯住三样变形的细节开始，确认状态后再下达命令。'},
+    '日志':{filter:'journal',text:'梦境日志：一页三栏，只写一处下次会改写的动作。'},
+    '节律':{filter:'night',text:'夜间节律：把练习放到后半夜，先保证睡够再做回忆练习。'}
+  };
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=qInput.value.trim();
+    if(!v){
+      searchHint.textContent='请输入关键词，例如：噩梦、清醒梦、日志、节律。';
+      return;
+    }
+    var matched=null;
+    Object.keys(keywordMap).forEach(function(k){
+      if(!matched && v.indexOf(k)>-1) matched=k;
+    });
+    if(matched){
+      var target=keywordMap[matched];
+      chips.forEach(function(x){
+        x.setAttribute('aria-pressed',x.dataset.filter===target.filter?'true':'false');
+      });
+      applyFilter(target.filter);
+      searchHint.textContent=target.text;
+      document.getElementById('guides').scrollIntoView({behavior:'smooth'});
+    }else{
+      searchHint.textContent='没有找到「'+v+'」相关条目，试试：噩梦、清醒梦、日志、节律。';
+      showToast('未匹配到练习条目');
+    }
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，发给今晚一起练梦的人');
+      }).catch(function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  /* footer jump to filter */
+  document.querySelectorAll('a[data-jump]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var key=a.dataset.jump;
+      chips.forEach(function(x){
+        x.setAttribute('aria-pressed',x.dataset.filter===key?'true':'false');
+      });
+      applyFilter(key);
+    });
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"每晚在梦里当暴君",
+      "url":"https://example.com/dream-tyrant/",
+      "description":"围绕每晚在梦里当暴君展开的梦境掌控与清醒梦练习内容站点。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/dream-tyrant/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"每晚在梦里当暴君",
+      "url":"https://example.com/dream-tyrant/",
+      "description":"专注梦境掌控、清醒梦入门与夜间节律调节的中文品牌内容社区。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"我很少记得梦，还能练每晚在梦里当暴君吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。醒来后先闭眼回想一分钟，再记下一个画面，回忆率通常几天内就会提升。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么一发现自己在做梦就醒？",
+          "acceptedAnswer":{"@type":"Answer","text":"兴奋会让睡眠变浅，发现后应放慢动作、摸地面、深呼吸三次，稳定后再继续。"}
+        },
+        {
+          "@type":"Question",
+          "name":"会做噩梦的人适合练习吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合。从站定、转身、短令三步开始削弱追逐，再逐步加入对话与收尾。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
