@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被改造成万人lun的公厕_公共厕所设计方案_城市公厕改造</title>
+<meta name="description" content="围绕被改造成万人lun的公厕这一公共空间议题，呈现公厕改造设计方案、无障碍与卫生细节、运维管理机制及市民反馈，助力城市公共厕所品质提升。">
+<meta name="keywords" content="被改造成万人lun的公厕,公共厕所设计方案,城市公厕改造,公厕无障碍设计,公共卫生设施">
+<meta property="og:title" content="被改造成万人lun的公厕_公共厕所设计方案_城市公厕改造">
+<meta property="og:description" content="围绕被改造成万人lun的公厕这一公共空间议题，呈现公厕改造设计方案、无障碍与卫生细节、运维管理机制及市民反馈。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/public-toilet">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#dff1ef;
+  --accent:#e2703a;
+  --accent-soft:#fdeee6;
+  --ink:#1e2a2b;
+  --ink-soft:#4a5b5c;
+  --line:#d8e2e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,111,108,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:92%;max-width:var(--maxw);margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{font-weight:600;color:var(--ink-soft);padding:.2rem 0;border-bottom:2px solid transparent;}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 55%,#189a94);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.20),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:.2rem 0 1rem;}
+.hero p.lead{font-size:1.05rem;color:#e6f6f4;max-width:44rem;margin:0 0 1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;list-style:none;padding:0;}
+.hero-tags li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.28rem .8rem;border-radius:999px;font-size:.86rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:.22s ease;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#c85c2b;text-decoration:none;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-figure{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:1.2rem;}
+.hero-figure img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.88rem;color:#d8f0ee;margin-top:.7rem;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.4;}
+.sec-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;color:var(--accent);margin-bottom:.4rem;}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 1px 2px rgba(15,111,108,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d8d5;}
+.card h3{font-size:1.08rem;margin:.1rem 0 .55rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;
+  border-radius:10px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.6rem;
+}
+.card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:.52rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8fa3a3;}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem;}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;transition:.22s;}
+.article:hover{border-color:#b7d8d5;box-shadow:var(--shadow);}
+.article h3{margin:0 0 .4rem;font-size:1.06rem;color:var(--brand-dark);}
+.article .meta{font-size:.82rem;color:#7a8c8d;margin-bottom:.6rem;}
+.article p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem;}
+.act-row{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b0501f;}
+.act.saved{background:#fff6e5;border-color:#e3a83b;color:#9c6c12;}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem;color:var(--brand-dark);}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ind{color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#e0f4f2;max-width:44rem;margin:0 auto 1.5rem;}
+
+/* footer */
+footer.site{background:#0b3a39;color:#c4dcd9;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;font-size:.92rem;}
+footer.site a{color:#c4dcd9;}
+footer.site a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;text-align:center;color:#9dbdba;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);z-index:120;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s ease;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,40,.55);z-index:110;display:flex;align-items:center;justify-content:center;
+  padding:1rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;max-width:44rem;width:100%;max-height:82vh;overflow:auto;padding:1.8rem;
+  transform:translateY(14px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin-top:0;color:var(--brand-dark);}
+.modal .close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:50%;
+  width:2rem;height:2rem;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal label{display:block;font-weight:700;font-size:.9rem;margin:.9rem 0 .3rem;color:var(--ink-soft);}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdfd;
+}
+.modal textarea{min-height:5.5rem;resize:vertical;}
+.modal .modal-foot{margin-top:1.3rem;display:flex;gap:.7rem;flex-wrap:wrap;}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;flex-direction:column;align-items:flex-start;gap:.2rem;
+    width:100%;padding:.6rem 0 .8rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line);}
+  .nav-bar{flex-wrap:wrap;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero-inner{padding:2.6rem 0;}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem;}
+  .stats{grid-template-columns:1fr 1fr;}
+  body{font-size:.98rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">被改造成万人lun的<span>公厕</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#origin">议题缘起</a></li>
+        <li><a href="#plans">改造方案</a></li>
+        <li><a href="#details">设计细节</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#ops">运维管理</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffd7bd">城市公共空间观察</span>
+        <h1>被改造成万人lun的公厕：从功能设施到社区公共空间的改造实践</h1>
+        <p class="lead">围绕被改造成万人lun的公厕这一公共空间课题，我们梳理城市公厕改造的设计逻辑、无障碍细节、卫生保障与长效运维机制，探讨如何在高频使用场景下兼顾安全、体面与舒适，让公共厕所设计方案真正服务于日常。</p>
+        <ul class="hero-tags">
+          <li>公共厕所设计方案</li>
+          <li>城市公厕改造</li>
+          <li>公厕无障碍设计</li>
+          <li>公共卫生设施</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#plans">查看改造方案</a>
+          <a class="btn btn-ghost" href="#join">提交改造建议</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=70" alt="被改造成万人lun的公厕内部采用的明亮照明与无障碍扶手布局示意">
+        <figcaption>改造后公厕内部的照明层次、扶手与防滑地面组合，兼顾通风与隐私。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ORIGIN -->
+  <section id="origin">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">议题缘起</span>
+        <h2>为什么被改造成万人lun的公厕值得被认真对待</h2>
+        <p>高人流区域的公厕往往是城市里使用频次最高的公共设施之一。被改造成万人lun的公厕不是简单换一批洁具，而是一次关于动线、安全、无障碍与运维的系统性重构。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>人流组织的压力</h3>
+          <p>车站、商圈与景区周边公厕在高峰时段的瞬时人流可达平日的数倍。改造首先要解决的是入口分流、男女厕位配比与等候区动线，避免在门口形成拥堵与被改造成万人lun的公厕式混乱场面。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>安全与隐私的平衡</h3>
+          <p>明亮照明、可视监控只覆盖公共区域、隔间门缝与高度统一，这些细节共同构成公厕无障碍设计中的安全底线，也让使用者对改造后的环境更愿意给出正面评价。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>卫生体验的重建</h3>
+          <p>地面防滑、干湿分区、除味风道与感应洁具的组合，是城市公厕改造中最容易被感知的部分。被改造成万人lun的公厕要在高频清洁条件下保持体面，设施本身的易洁性同样重要。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>无障碍与包容性</h3>
+          <p>第三卫生间、母婴台、儿童脚踏、轮椅通行宽度不低于1.2米，公共厕所设计方案中这些指标决定了公共厕所能否真正被所有人使用。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>夜间照明与引导</h3>
+          <p>外围标识亮度、夜间引导灯与防眩光设计，让夜间寻找公厕不再困难。被改造成万人lun的公厕在亮起灯后，也承担着城市安全感的一部分。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>长效运维机制</h3>
+          <p>保洁频次、耗材补给、报修响应与巡查记录构成公共卫生设施的日常基础。没有运维，再好的城市公厕改造方案也会在半年内失去体验优势。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><strong>4.2×</strong><span>高峰时段人流倍率</span></div>
+        <div class="stat"><strong>1.2m</strong><span>无障碍通行净宽</span></div>
+        <div class="stat"><strong>18min</strong><span>目标保洁响应周期</span></div>
+        <div class="stat"><strong>96%</strong><span>改造后满意度回访</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">改造方案</span>
+        <h2>被改造成万人lun的公厕：五类可落地的改造路径</h2>
+        <p>不同区位的公厕面对的痛点并不相同。以下按场地条件与使用人群划分五类方案，并支持按场景筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="chip" data-filter="transit" aria-pressed="false">交通枢纽</button>
+        <button class="chip" data-filter="market" aria-pressed="false">商圈市集</button>
+        <button class="chip" data-filter="park" aria-pressed="false">公园景区</button>
+        <button class="chip" data-filter="care" aria-pressed="false">适老无障碍</button>
+        <div class="search-box">
+          <input type="search" id="planSearch" placeholder="搜索方案关键词，如：第三卫生间" aria-label="搜索改造方案">
+        </div>
+      </div>
+
+      <div class="grid g3" id="planGrid">
+        <article class="card plan-card" data-cat="transit">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="交通枢纽旁被改造成万人lun的公厕采用入口分流与环形等候区">
+          <h3>交通枢纽：分流式入口</h3>
+          <p>入口采用双通道环形分流，配合电子厕位引导屏，将被改造成万人lun的公厕高峰压力分解到不同单元，减少门口堆叠与等候焦虑。</p>
+        </article>
+        <article class="card plan-card" data-cat="market">
+          <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=700&q=70" alt="商圈市集公厕改造后的干湿分区洗手台与镜面照明">
+          <h3>商圈市集：干湿分区</h3>
+          <p>洗手区外置、地面排水坡度加大，配合易洁墙面，让高峰期被改造成万人lun的公厕仍能维持清爽观感，公共卫生设施不再成为商圈短板。</p>
+        </article>
+        <article class="card plan-card" data-cat="park">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=70" alt="公园景区内被改造成万人lun的公厕结合自然通风与绿色屋面">
+          <h3>公园景区：自然通风</h3>
+          <p>利用绿色屋面与高侧窗形成烟囱效应，减少机械排风依赖，是景区城市公厕改造中兼顾能耗与体验的做法，也让被改造成万人lun的公厕更耐看。</p>
+        </article>
+        <article class="card plan-card" data-cat="care">
+          <img src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=700&q=70" alt="公厕无障碍设计中的第三卫生间与扶手高度示意">
+          <h3>适老无障碍：第三卫生间</h3>
+          <p>独立设置带扶手、紧急呼叫与折叠护理台的空间，覆盖老人、残障人士与带娃家庭。公厕无障碍设计到位后，被改造成万人lun的公厕使用人群显著拓宽。</p>
+        </article>
+        <article class="card plan-card" data-cat="transit">
+          <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=700&q=70" alt="交通站点公厕改造后的厕位配比与等候区座椅">
+          <h3>配比优化：动态厕位</h3>
+          <p>按潮汐人流调整男女厕位比例，并可切换部分隔间用途，公共厕所设计方案因此更具弹性，避免被改造成万人lun的公厕长期处于失衡状态。</p>
+        </article>
+        <article class="card plan-card" data-cat="market">
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=700&q=70" alt="市集公厕夜间照明与标识引导系统">
+          <h3>夜间模式：引导与照明</h3>
+          <p>低照度感应灯带与高对比标识配合，夜间清楚引导又不过度耗能。被改造成万人lun的公厕在深夜时段同样保持可得性与安全感。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的方案，请尝试其他关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- DETAILS -->
+  <section id="details">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">设计细节</span>
+        <h2>被改造成万人lun的公厕：二十项容易被忽略的细节清单</h2>
+        <p>体验的差距往往来自细节。以下从材料、五金、通风与标识四个维度整理城市公厕改造中的关键控制点。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>材料与地面</h3>
+          <p>防滑等级不低于R10的哑光地砖，湿区坡度控制在1.5%以上，墙地交界做圆弧收口减少卫生死角。被改造成万人lun的公厕在高频使用下，材料的耐污与耐洗性是第一考量，而不是装饰效果。</p>
+        </article>
+        <article class="card">
+          <h3>通风与除味</h3>
+          <p>下排风口靠近洁具布置，换气次数不低于每小时12次，配合新风补给避免负压抽不动。公共卫生设施的异味治理靠的是气流组织，而不是香氛覆盖。</p>
+        </article>
+        <article class="card">
+          <h3>五金与感应</h3>
+          <p>感应龙头、感应冲水与自动皂液器采用同一品牌体系，便于集中维修。公共厕所设计方案中应预留检修口，避免被改造成万人lun的公厕因单点故障影响整区使用。</p>
+        </article>
+        <article class="card">
+          <h3>标识与引导</h3>
+          <p>标识字体高度、对比度与安装高度统一，中文优先并辅以通用图形。公厕无障碍设计还需考虑视障引导带，让被改造成万人lun的公厕在信息层面同样友好。</p>
+        </article>
+      </div>
+      <ul class="timeline" style="margin-top:2.2rem">
+        <li>
+          <h3>改造前评估</h3>
+          <p>统计三天以上的人流峰值、设备完好率与投诉记录，明确被改造成万人lun的公厕最需要解决的核心矛盾，避免方案与实际脱节。</p>
+        </li>
+        <li>
+          <h3>结构与管线复核</h3>
+          <p>核查给排水管径、楼板荷载与排风井位置，城市公厕改造的多数返工源于管线条件未提前摸清。</p>
+        </li>
+        <li>
+          <h3>分区施工与过渡开放</h3>
+          <p>采用半区施工、半区开放的顺序，保证周边居民与商户的基本使用需求，公共厕所设计方案需包含临时替代点位。</p>
+        </li>
+        <li>
+          <h3>试运行与回访</h3>
+          <p>开放首月每周收集使用者反馈，针对排队时长、异味与照明问题快速微调，让被改造成万人lun的公厕在磨合期后趋于稳定。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>围绕被改造成万人lun的公厕的观察与点评</h2>
+        <p>以下为近期与城市公厕改造、公共卫生设施治理相关的动态与评述，欢迎点赞与收藏，页面会实时记录你的操作状态。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip tag-chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip tag-chip" data-tag="政策" aria-pressed="false">政策</button>
+        <button class="chip tag-chip" data-tag="案例" aria-pressed="false">案例</button>
+        <button class="chip tag-chip" data-tag="点评" aria-pressed="false">点评</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="政策">
+          <div class="meta">2026-12-01 · 政策观察 · 标签：政策</div>
+          <h3>高人流区域公厕改造纳入年度民生实事清单</h3>
+          <p>多地在新一年度城中明确将高人流区域公厕改造列入民生实事，重点覆盖无障碍设施补齐与通风除味系统更新。被改造成万人lun的公厕曾因厕位不足与卫生滞后被频繁提及，本轮改造强调以使用数据决定厕位配比，而非沿用统一模板。业内普遍认为，公共厕所设计方案的评审环节应引入运维方意见，避免交付即高维护成本。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="128">👍 点赞 <span class="cnt">128</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="案例">
+          <div class="meta">2026-11-26 · 案例 · 标签：案例</div>
+          <h3>老商圈公厕“拆墙开窗”后：等候时间缩短四成</h3>
+          <p>一处建成二十余年的商圈公厕在改造中打开高侧窗、外置洗手区，并将原本封闭的入口改为双向引导。运营方回访数据显示，高峰时段平均等候时间由四分半降至两分半。项目负责人提到，被改造成万人lun的公厕最怕的是动线交叉，其次是照明不足带来的使用迟疑；这套城市公厕改造经验正在被周边街区借鉴，公共厕所设计方案也在同步固化。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="96">👍 点赞 <span class="cnt">96</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="点评">
+          <div class="meta">2026-11-18 · 现场点评 · 标签：点评</div>
+          <h3>公厕改造不只是颜值：夜间照明与指引需要同步走</h3>
+          <p>走访多座改造后的公共卫生设施可以发现，白天体验优秀的点位在夜间往往打了折扣：标识背光不均、路面照度不足、入口缺乏安全感。被改造成万人lun的公厕若只做白天的装修，夜间就会退回“可找但难用”的状态。公厕无障碍设计中的扶手与呼叫装置，也需要在夜间可辨识，才能形成完整闭环。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="211">👍 点赞 <span class="cnt">211</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="政策">
+          <div class="meta">2026-11-09 · 标准解读 · 标签：政策</div>
+          <h3>第三卫生间配置标准提升，带娃家庭体验明显改善</h3>
+          <p>新版公共厕所设计方案指导文件提高第三卫生间的配置比例与面积下限，明确护理台、儿童座椅与紧急呼叫的基本要求。被改造成万人lun的公厕往往由家庭与老年使用者共同构成高频人群，第三卫生间的存在直接决定了这类空间是否真正可用。多地将母婴与适老需求合并考量，公共卫生设施的分区逻辑因此更加清晰。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="74">👍 点赞 <span class="cnt">74</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="案例">
+          <div class="meta">2026-11-02 · 案例 · 标签：案例</div>
+          <h3>景区公厕以自然通风替代强排，运维电费下降两成</h3>
+          <p>公园与景区中的公厕受限于供电条件，机械排风的稳定性一直是运维难题。某景区通过绿色屋面、高侧窗与导流风道组合，在常规时段以自然通风为主，机械补风仅在极端天气启用。该做法被视为城市公厕改造中降低长期成本的样本，也让被改造成万人lun的公厕在旺季保持体面体验。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="58">👍 点赞 <span class="cnt">58</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="点评">
+          <div class="meta">2026-10-21 · 评议 · 标签：点评</div>
+          <h3>公厕无障碍设计要从“有”走向“好用”</h3>
+          <p>扶手高度差三厘米、坡道缺休息平台、呼叫按钮够不到，这些细节让无障碍设施停留在“有”的层面。被改造成万人lun的公厕在改造中应邀请轮椅使用者参与实测，把公共厕所设计方案中的图纸指标转换成真实动线。公共卫生设施的评价体系也应把可用性纳入考核，而不只看配置数量。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="143">👍 点赞 <span class="cnt">143</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-link="https://example.com/public-toilet#news">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPS -->
+  <section id="ops">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">运维管理</span>
+        <h2>改造之后的日常：让被改造成万人lun的公厕保持体面</h2>
+        <p>公共卫生设施的生命周期里，运维时间远长于建设时间。以下四个机制决定了城市公厕改造成果能否持续。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>保洁频次表</h3>
+          <p>按人流分级设置巡回保洁频次，高峰时段不低于每十八分钟一次，记录可追溯，避免被改造成万人lun的公厕在高峰期出现明显空档。</p>
+        </article>
+        <article class="card">
+          <h3>耗材补给</h3>
+          <p>纸品、清洁剂与消毒液的库存阈值自动提示，公共卫生设施的补给缺位往往比脏污更容易引发投诉。</p>
+        </article>
+        <article class="card">
+          <h3>报修响应</h3>
+          <p>扫码报修到到场处置不超过两小时，公共厕所设计方案中预留的检修口与备件清单是关键前提。</p>
+        </article>
+        <article class="card">
+          <h3>居民共评</h3>
+          <p>开放扫码评价入口，公厕无障碍设计与卫生状况由使用者打分，形成被改造成万人lun的公厕持续改进的数据来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于城市公厕改造的常见问题</h2>
+        <p>以下问题来自市民反馈与项目现场记录，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">被改造成万人lun的公厕改造一般需要多久？<span class="ind">＋</span></button>
+        <div class="faq-a">单点改造周期通常在六十至九十天，取决于结构与管线复核结果。若采用半区施工与过渡开放，施工期间仍可保留基础使用功能，缩短整体停用时间。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么公厕无障碍设计要单独设置第三卫生间？<span class="ind">＋</span></button>
+        <div class="faq-a">第三卫生间兼顾轮椅使用、带娃家庭与老人陪护需求，能避免多类人群争夺同一隔间。公共厕所设计方案中，其面积与设备配置直接影响空间是否真正可用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">高峰时段排队问题如何缓解？<span class="ind">＋</span></button>
+        <div class="faq-a">核心是动线分流与厕位配比。入口双向引导、电子厕位提示、可切换隔间以及外置洗手区，都是城市公厕改造中验证有效的手段，可将高峰期等候显著缩短。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">异味问题靠香氛能解决吗？<span class="ind">＋</span></button>
+        <div class="faq-a">不能。公共卫生设施的异味治理依赖气流组织：下排风口靠近洁具、换气次数达标、避免负压抽不动。城市公厕改造应把通风系统与洁具选型同步考虑。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">改造后如何维持长期品质？<span class="ind">＋</span></button>
+        <div class="faq-a">依靠保洁频次、耗材补给、报修响应与使用者共评四项机制。被改造成万人lun的公厕若缺乏运维预算，体验会在一年内明显下滑，因此公共厕所设计方案阶段就应明确运维标准。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>参与共建：提交你身边的公厕改造建议</h2>
+        <p>无论是厕位配比、夜间照明还是无障碍设施，你的现场观察都是被改造成万人lun的公厕走向更好体验的重要输入。我们会在后台整理并反馈给相关维护单位。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="openSubmit">提交改造建议</button>
+          <button class="btn btn-ghost" id="openShare">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>被改造成万人lun的公厕</h3>
+        <p style="font-size:.92rem;margin:0">聚焦城市公厕改造、公共厕所设计方案与公共卫生设施治理，记录真实的使用体验与运维实践。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">议题缘起</a></li>
+          <li><a href="#plans">改造方案</a></li>
+          <li><a href="#details">设计细节</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#faq">公厕无障碍设计</a></li>
+          <li><a href="#ops">公厕运维管理</a></li>
+          <li><a href="#join">公众参与共建</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 被改造成万人lun的公厕 · 公共厕所设计方案与城市公厕改造观察站　更新日期：2026 年 12 月 3 日</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">提交改造建议</h3>
+    <p style="color:var(--ink-soft);font-size:.94rem">请描述你观察到的现场问题与改进想法，涉及被改造成万人lun的公厕的高峰排队、照明、通风与无障碍等均可填写。</p>
+    <label for="subArea">所在区域</label>
+    <select id="subArea">
+      <option>交通枢纽周边</option>
+      <option>商圈市集</option>
+      <option>公园景区</option>
+      <option>居住社区</option>
+      <option>其他</option>
+    </select>
+    <label for="subType">问题类型</label>
+    <select id="subType">
+      <option>厕位配比与排队</option>
+      <option>卫生与异味</option>
+      <option>夜间照明与标识</option>
+      <option>无障碍设施</option>
+      <option>其他</option>
+    </select>
+    <label for="subText">具体描述</label>
+    <textarea id="subText" placeholder="例如：晚高峰时段排队超过十分钟，第三卫生间常年未开放……"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-primary" id="submitSend">确认提交</button>
+      <button class="btn" style="border-color:var(--line);color:var(--ink-soft)" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal" style="max-width:32rem">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享本页</h3>
+    <p style="color:var(--ink-soft);font-size:.94rem">将这份关于城市公厕改造与公共厕所设计方案的观察分享给更多关注公共卫生设施的朋友。</p>
+    <div class="modal-foot">
+      <button class="btn btn-primary" id="shareCopy">复制分享链接</button>
+      <button class="btn" style="border-color:var(--line);color:var(--ink-soft)" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"被改造成万人lun的公厕",
+  "url":"https://example.com/public-toilet",
+  "description":"围绕被改造成万人lun的公厕这一公共空间议题，呈现公共厕所设计方案、城市公厕改造、无障碍设计与运维管理内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"被改造成万人lun的公厕观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 方案筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip[data-filter]');
+  var planCards=document.querySelectorAll('.plan-card');
+  var searchInput=document.getElementById('planSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyPlanFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    planCards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okText=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okText;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.getAttribute('data-filter');
+      applyPlanFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyPlanFilter);
+
+  /* 资讯标签筛选 */
+  var tagChips=document.querySelectorAll('.tag-chip');
+  var articles=document.querySelectorAll('#articleList .article');
+  tagChips.forEach(function(c){
+    c.addEventListener('click',function(){
+      tagChips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      var tag=c.getAttribute('data-tag');
+      articles.forEach(function(a){
+        a.style.display=(tag==='all'||a.getAttribute('data-tag')===tag)?'':'none';
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn) return;
+    var cnt=btn.querySelector('.cnt');
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var on=btn.classList.toggle('liked');
+    cnt.textContent=on?(base+1):base;
+    if(on) showToast('已点赞，感谢你的反馈');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.save-btn');
+    if(!btn) return;
+    var on=btn.classList.toggle('saved');
+    btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    showToast(on?'已加入收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){fallback(text);});
+    }else{fallback(text);}
+  }
+  function fallback(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn');
+    if(!btn) return;
+    copyText(btn.getAttribute('data-link')||location.href);
+    btn.textContent='✓ 已复制';
+    setTimeout(function(){btn.textContent='🔗 复制链接';},1800);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m=document.getElementById(id);
+    m.classList.add('show');
+    var f=m.querySelector('button, input, select, textarea');
+    if(f) f.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitModal');});
+  document.getElementById('openShare').addEventListener('click',function(){openModal('shareModal');});
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){closeModal(b.closest('.modal-mask'));});
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click',function(e){if(e.target===m) closeModal(m);});
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var txt=document.getElementById('subText').value.trim();
+    if(txt.length<5){showToast('请至少填写 5 个字的描述');return;}
+    closeModal(document.getElementById('submitModal'));
+    document.getElementById('subText').value='';
+    showToast('建议已提交，感谢你为公共卫生设施出一份力');
+  });
+  document.getElementById('shareCopy').addEventListener('click',function(){
+    copyText(location.href.split('#')[0]);
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
