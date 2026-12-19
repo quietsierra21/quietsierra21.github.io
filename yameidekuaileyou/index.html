@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雅美的快乐游园小说梧桐匣子_原创童话游园故事阅读_奇趣小说连载</title>
+<meta name="description" content="雅美的快乐游园小说梧桐匣子，收录原创游园童话故事连载、人物档案与章节解读，畅读雅美的奇幻游园旅程。">
+<meta name="keywords" content="雅美的快乐游园小说,梧桐匣子,游园小说,原创童话,小说连载">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3f6f5e;
+  --brand-dark:#2c5245;
+  --brand-light:#8fc3ad;
+  --accent:#e0a458;
+  --accent-dark:#c9853a;
+  --ink:#1f2a26;
+  --ink-soft:#4d5c56;
+  --paper:#f4f8f5;
+  --paper-alt:#e7f0ea;
+  --line:#cfded7;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,42,38,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-dark);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.08rem,1.9vw,1.32rem)}
+p{margin:0 0 1em}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:.9rem;cursor:pointer;
+  display:none;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:600;transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--paper-alt);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+@media(max-width:820px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);display:none;padding:.5rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .9rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#2c5245 0%,#3f6f5e 55%,#5a8c78 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(224,164,88,.32),transparent 55%);
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd7a0}
+.hero-kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  padding:.3rem .75rem;border-radius:999px;background:rgba(255,255,255,.16);
+  margin-bottom:1rem;
+}
+.hero p{color:#dceee6;max-width:54ch}
+.hero-img{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b2118;box-shadow:0 6px 18px rgba(224,164,88,.4)}
+.btn-primary:hover{background:#eeb269}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-img{order:-1}
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent-dark);
+  text-transform:uppercase;
+}
+.band{background:var(--paper-alt)}
+.band-deep{background:linear-gradient(180deg,#eef5f0,#e2ede6)}
+
+/* Intro stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow)}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* Shelf / cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.3rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,42,38,.14);border-color:var(--brand-light);
+}
+.card-img{position:relative;overflow:hidden}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(63,111,94,.92);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.35em}
+.card-meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.5em}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--paper);border-radius:999px;
+  padding:.32rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.act.liked{background:#fdeaf0;border-color:#f0a9c0;color:#c2466e}
+.act.saved{background:#eef4ff;border-color:#a9c1f0;color:#3f5fa8}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.load-more-wrap{text-align:center;margin-top:1.8rem}
+
+/* Chapters */
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;
+  transition:box-shadow .22s,transform .22s;
+}
+.chapter:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.chapter-no{
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);line-height:1;flex:none;
+}
+.chapter h3{margin-bottom:.3em;font-size:1.02rem}
+.chapter p{font-size:.9rem;color:var(--ink-soft);margin:0}
+@media(max-width:820px){.chapters{grid-template-columns:1fr}}
+
+/* People */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.person{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .22s;
+}
+.person:hover{transform:translateY(-4px)}
+.person img{
+  width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid var(--paper-alt);
+}
+.person h3{font-size:1.05rem;margin-bottom:.15em}
+.person .role{font-size:.82rem;color:var(--accent-dark);font-weight:700;margin-bottom:.7em}
+.person p{font-size:.9rem;color:var(--ink-soft);margin:0}
+@media(max-width:820px){.people{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--paper-alt)}
+.faq-q .plus{transition:transform .25s;color:var(--accent-dark);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;
+  padding:0 1.15rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.15rem 1.1rem}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:#d8ece4;max-width:60ch;margin-inline:auto}
+.subscribe{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.subscribe input{
+  padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;min-width:min(280px,80vw);
+  font-family:inherit;
+}
+.subscribe input::placeholder{color:#c6e0d6}
+.subscribe input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.22)}
+.form-msg{font-size:.88rem;margin-top:.8rem;min-height:1.4em;color:#ffd7a0;font-weight:600}
+
+/* Footer */
+.site-footer{background:#20403a;color:#bfd6cd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8em}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45em}
+.site-footer a{color:#bfd6cd}
+.site-footer a:hover{color:#ffd7a0;text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* Floating */
+.to-top{
+  position:fixed;right:5vw;bottom:5vh;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,42,38,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+.toast{
+  position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="雅美的快乐游园小说梧桐匣子 首页">
+      <span class="logo-mark">梧</span>雅美的快乐游园小说梧桐匣子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#about">故事缘起</a></li>
+        <li><a href="#shelf">章节书架</a></li>
+        <li><a href="#chapters">分章导读</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">原创游园童话 · 连载中</span>
+        <h1 id="heroTitle">雅美的快乐游园小说<br><em>梧桐匣子</em>开启的一段奇旅</h1>
+        <p>梧桐树下藏着一只旧木匣，打开它，雅美就能踏进一座只在季风里出现的游园。旋转木马会唱歌，摩天轮会记事，糖画摊的老板记得每一个走散的梦。这里是所有游园故事的起点，也是每一位读者可以慢慢翻阅的心灵假期。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">进入章节书架</a>
+          <a class="btn btn-ghost" href="#about">先看故事缘起</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=900&q=70" alt="梧桐树下的木匣与游园旋转木马，雅美的快乐游园小说梧桐匣子故事主场景" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="band" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">故事缘起</span>
+        <h2 id="aboutTitle">一只梧桐匣子，如何装下整座游园</h2>
+        <p>雅美的快乐游园小说梧桐匣子，讲的从来不是宏大的冒险，而是一个孩子用好奇心守住的游园。故事以四季为章，以木匣为门，把游乐场里那些容易被忽略的角落写成会呼吸的房间。</p>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>《梧桐匣子》的第一页写着一句很朴素的话：游园不是玩的地方，是记性好的人留给记性差的人。雅美第一次听见这句话，是在夏末的傍晚。她蹲在梧桐树根旁，捡到一只被雨水泡软了角的木匣，匣盖上刻着一圈小小的摩天轮。她只是轻轻一擦，木板就松开了，里面没有珠宝，没有旧信，只有一片薄薄的、还带着阳光味道的票根。</p>
+          <p>票根背面写着三个字：雅美收。于是整个夏天都变得不太一样了。她带着梧桐匣子绕着围墙走了三圈，第四圈时围墙自己让开一条缝，一座安静下来的游园在她眼前亮起灯来。这就是故事真正的开端——一个不太起眼的傍晚，一次不太响亮的开门。</p>
+          <p>在这部长篇游园小说里，雅美遇到的人都不算传奇：修摩天轮的老柯只记得齿轮的数量，糖画铺的阿蔓认得所有人的童年口味，管着旋转木马的阿棠总在数圈。可正是这些琐碎的人与事，让这座游园显得真实。梧桐匣子像一册活的索引，每翻一页，就有一段被遗忘的场景重新亮起来。</p>
+          <p>我们把它整理成连载，是希望读者可以按喜欢的节奏读下去。你可以从任意一章进门，也可以在某一章的结尾合上木匣，明天再来。游园不催人，小说也不催人。</p>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="夕阳光线下的游园摩天轮剪影，对应梧桐匣子章节中的摩天轮记事场景" width="800" height="600" loading="lazy">
+        </figure>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b>四季</b><span>故事章节跨度</span></div>
+        <div class="stat"><b>36</b><span>已收录场景书签</span></div>
+        <div class="stat"><b>7</b><span>核心人物档案</span></div>
+        <div class="stat"><b>12万+</b><span>读者累计翻阅</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shelf" aria-labelledby="shelfTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">章节书架</span>
+        <h2 id="shelfTitle">梧桐匣子里的游园故事，随取随读</h2>
+        <p>按场景标签筛选，或直接输入名字、地点、关键词进行搜索。每一张卡片都对应雅美的快乐游园小说中的一个可独立阅读的片段，点开即可进入导读。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索游园章节</label>
+          <input id="searchInput" type="search" placeholder="搜索章节、地点或人物，如：摩天轮、糖画、木马" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="入口">入口</button>
+          <button class="chip" data-tag="游乐设施">游乐设施</button>
+          <button class="chip" data-tag="小吃摊">小吃摊</button>
+          <button class="chip" data-tag="夜场">夜场</button>
+          <button class="chip" data-tag="幽灵与传说">幽灵与传说</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="入口" data-key="梧桐树 木匣 雨夜 门缝">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?auto=format&fit=crop&w=600&q=70" alt="雨后的梧桐树根与旧木匣，雅美第一次打开梧桐匣子的入口场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">入口</span>
+          </div>
+          <div class="card-body">
+            <h3>第一章 · 雨停在梧桐叶上</h3>
+            <p class="card-meta">场景：树根旁 · 建议阅读 6 分钟</p>
+            <p>雅美捡到梧桐匣子的那个傍晚，雨刚停。她擦掉匣盖上的水珠，摩天轮刻纹亮了一下，围墙让开一条缝。游园的门开得很轻，像有人深夜归来。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128" aria-pressed="false">👍 <span>128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="游乐设施" data-key="旋转木马 阿棠 数圈 音乐">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=600&q=70" alt="夜晚亮灯的旋转木马，梧桐匣子小说中阿棠负责数圈的游乐设施场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">游乐设施</span>
+          </div>
+          <div class="card-body">
+            <h3>第二章 · 阿棠数到第七圈</h3>
+            <p class="card-meta">场景：旋转木马 · 建议阅读 7 分钟</p>
+            <p>阿棠说旋转木马从来不会让人迷路，只会让人忘记时间。雅美第一次坐上去时，音乐停了，木马却还在走。她这才明白，游园里的时钟是有人负责照看的。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="96" aria-pressed="false">👍 <span>96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="游乐设施" data-key="摩天轮 老柯 齿轮 记事">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502301197179-65228ab57f78?auto=format&fit=crop&w=600&q=70" alt="黄昏中的摩天轮与晚霞，对应雅美的快乐游园小说里老柯修理的摩天轮" width="600" height="375" loading="lazy">
+            <span class="card-tag">游乐设施</span>
+          </div>
+          <div class="card-body">
+            <h3>第三章 · 摩天轮记得所有人的愿望</h3>
+            <p class="card-meta">场景：摩天轮 · 建议阅读 8 分钟</p>
+            <p>老柯修了一辈子摩天轮，能听出每个齿轮的脾气。他告诉雅美，最高的那节轿厢不接待客人，专门用来存放那些说不出口的小愿望。雅美犹豫了很久，才把匣子放上去。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="154" aria-pressed="false">👍 <span>154</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="小吃摊" data-key="糖画 阿蔓 口味 童年">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=70" alt="手工糖画摊位与糖浆拉丝，梧桐匣子小说中阿蔓的糖画铺" width="600" height="375" loading="lazy">
+            <span class="card-tag">小吃摊</span>
+          </div>
+          <div class="card-body">
+            <h3>第四章 · 阿蔓的糖画会认人</h3>
+            <p class="card-meta">场景：糖画铺 · 建议阅读 5 分钟</p>
+            <p>阿蔓做糖画从不问客人要什么图案，只看一眼就能画出对方小时候最喜欢的形状。雅美拿到一只不会飞的纸鹤，阿蔓说，那是因为她心里还留着一句没说完的话。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="87" aria-pressed="false">👍 <span>87</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜场" data-key="夜场 灯 闭园 巡夜">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=70" alt="星空下的游园夜场灯火，雅美的快乐游园小说夜场章节配图" width="600" height="375" loading="lazy">
+            <span class="card-tag">夜场</span>
+          </div>
+          <div class="card-body">
+            <h3>第五章 · 闭园之后，灯还亮着</h3>
+            <p class="card-meta">场景：夜场 · 建议阅读 9 分钟</p>
+            <p>十一点整，游园会依次熄灯，只有梧桐树下的那一盏留到最后。雅美跟着巡夜人走完全程，发现每到一处，都有人在悄悄为第二天的游客修整细节。夜色不是结束，是准备。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="112" aria-pressed="false">👍 <span>112</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幽灵与传说" data-key="幽灵 传说 旧票根 遗失">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1503437313881-503a91226402?auto=format&fit=crop&w=600&q=70" alt="雾中的旧游园入口与斑驳招牌，梧桐匣子传说章节的幽灵场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">幽灵与传说</span>
+          </div>
+          <div class="card-body">
+            <h3>第六章 · 捡到票根的人</h3>
+            <p class="card-meta">场景：旧入口 · 建议阅读 8 分钟</p>
+            <p>游园里流传着一个说法：谁捡到过期的票根，谁就能替一位旧客人完成一次未尽的游览。雅美在匣底摸到一张褪色的票，持票人一栏写着“雅美”，日期是很多年前。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="141" aria-pressed="false">👍 <span>141</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入口" data-key="围墙 影 树 归途">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=600&q=70" alt="清晨薄雾里的梧桐围墙与小路，雅美在愿望小径尽头回望的入口场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">入口</span>
+          </div>
+          <div class="card-body">
+            <h3>第七章 · 愿望小径尽头的回头</h3>
+            <p class="card-meta">场景：愿望小径 · 建议阅读 7 分钟</p>
+            <p>小径的尽头是一堵看起来过不去的墙。雅美站在那里，听见身后有人喊她的名字，回头的一瞬间，梧桐匣子忽然变得很轻。原来门从来不是墙，是回头的动作。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="73" aria-pressed="false">👍 <span>73</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="小吃摊" data-key="棉花糖 云 甜 阿蔓">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=600&q=70" alt="朵状的粉色棉花糖，雅美的快乐游园小说糖画铺续篇甜食场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">小吃摊</span>
+          </div>
+          <div class="card-body">
+            <h3>第八章 · 棉花糖里的一小朵云</h3>
+            <p class="card-meta">场景：棉花糖车 · 建议阅读 6 分钟</p>
+            <p>阿蔓说每朵棉花糖里都藏着一小片云，吃掉它，坏心情就会散。雅美不信，可她咬下第一口时，确实看见游园上空的云移开了一角，露出很亮的蓝。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="64" aria-pressed="false">👍 <span>64</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="load-more-wrap">
+        <a class="btn btn-primary" href="#chapters">查看完整分章导读</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" class="band-deep" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">分章导读</span>
+        <h2 id="chaptersTitle">顺着四季读，游园才慢慢亮起来</h2>
+        <p>梧桐匣子里的故事按季节排布，每一季都有不同的声音与光线。下面是我们为读者准备的分章导读，帮助你决定从哪一页开始。</p>
+      </div>
+      <div class="chapters">
+        <article class="chapter reveal">
+          <div class="chapter-no">壹</div>
+          <div>
+            <h3>春 · 开园的钟声</h3>
+            <p>春天是游园最吵的季节。风把彩旗吹得哗啦响，修理工在给每一节木马重新上漆。雅美在这一章认识了巡夜人和售票窗口后的阿蔓，也第一次明白，热闹是要有人提前准备的。这一部分适合第一次接触雅美的快乐游园小说的读者。</p>
+          </div>
+        </article>
+        <article class="chapter reveal">
+          <div class="chapter-no">贰</div>
+          <div>
+            <h3>夏 · 雨夜的门缝</h3>
+            <p>夏天多雨，梧桐匣子最容易在这时打开。这一章节奏最慢，多是关于等待与重逢的片段。雅美在雨里绕围墙走了四圈，才找到那扇会自己让路的地方。许多读者说，这一章像一封写给童年的长信。</p>
+          </div>
+        </article>
+        <article class="chapter reveal">
+          <div class="chapter-no">叁</div>
+          <div>
+            <h3>秋 · 数不清的圈</h3>
+            <p>秋天的游园安静下来。阿棠数木马的圈数，老柯数摩天轮的齿轮，雅美数匣子里剩下的票根。所有数字在这里都有了温度。这一章把游园小说的日常感写到最细，也埋下了关于票根来历的伏笔。</p>
+          </div>
+        </article>
+        <article class="chapter reveal">
+          <div class="chapter-no">肆</div>
+          <div>
+            <h3>冬 · 最后一张票根</h3>
+            <p>冬天闭园早，灯却亮得久。故事在这里收束，也在收束中留下新的入口。雅美决定把梧桐匣子交还树根，可匣子没有关上——它只是在等下一个好奇的人。这一章的结尾，正是整部游园小说的气口所在。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">人物志</span>
+        <h2 id="peopleTitle">雅美游园日志里，反复出现的七个人</h2>
+        <p>梧桐匣子的扉页上有一张折痕很深的名单，写着游园里那些“必须记住”的人。他们不负责推动情节，他们负责让游园真实。</p>
+      </div>
+      <div class="people">
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=200&q=70" alt="背包女孩的侧影，代表雅美的快乐游园小说主角雅美" width="200" height="200" loading="lazy">
+          <h3>雅美</h3>
+          <p class="role">故事的拾遗者</p>
+          <p>好奇心很足，胆子一般。捡到梧桐匣子之后，她把每个周末都交给这座游园。她习惯在每章结尾留一句没说完的话，等下次再补。</p>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1544348817-5f2cf14b88c8?auto=format&fit=crop&w=200&q=70" alt="修理匠的手与工具特写，对应小说里修理摩天轮的老柯" width="200" height="200" loading="lazy">
+          <h3>老柯</h3>
+          <p class="role">摩天轮修理匠</p>
+          <p>记得每一颗齿轮的脾气，却不记得游客的名字。他相信机器比人更诚实，因为坏掉的零件从不撒谎。</p>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1464306208223-e0b6a8f9c9a6?auto=format&fit=crop&w=200&q=70" alt="糖画摊主制作糖浆的暖色场景，对应梧桐匣子里的阿蔓" width="200" height="200" loading="lazy">
+          <h3>阿蔓</h3>
+          <p class="role">糖画铺主人</p>
+          <p>只凭一眼就能画出客人童年的口味。她说话慢，糖却拉得极细，据说细到能照出一个人旧时的模样。</p>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=200&q=70" alt="旋转木马管理员的背影，对应小说中数圈的阿棠" width="200" height="200" loading="lazy">
+          <h3>阿棠</h3>
+          <p class="role">旋转木马看守</p>
+          <p>负责数和圈，也负责提醒客人下车。她永远站在音乐最响的那一格旁边，像是怕游园的节奏跑掉。</p>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="提灯巡夜的老人，雅美的快乐游园小说巡夜人角色" width="200" height="200" loading="lazy">
+          <h3>巡夜人</h3>
+          <p class="role">闭园后的守灯者</p>
+          <p>十一点熄灯，唯独梧桐树下那盏留到最后。他走了很多年这条路，每一盏灯的亮度都记在心里。</p>
+        </article>
+        <article class="person reveal">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="戴围裙的年轻售票员，对应梧桐匣子入口处的售票窗口" width="200" height="200" loading="lazy">
+          <h3>小满</h3>
+          <p class="role">入口售票员</p>
+          <p>负责核对票根上的日期。她总说，过期的票不是废票，是还没到站的票，只要人还在等，它就有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于这部游园小说，你可能想知道的</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">《雅美的快乐游园小说梧桐匣子》从哪里开始读比较好？<span class="plus">+</span></button>
+          <div class="faq-a"><p>推荐从第一章《雨停在梧桐叶上》开始，它是整部游园小说的入口。如果你更想先感受氛围，也可以直接跳到第三章的摩天轮记事，那一章对人物关系交代得最轻，独立阅读没有障碍。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">梧桐匣子到底是什么，它有什么特别之处？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在故事里，梧桐匣子是一只会记录游园的旧木匣，匣盖上刻着摩天轮。它既是一把钥匙，也是一册索引：每翻开一层，游园就会重新亮起一段被遗忘的场景。它不是魔法道具，更像一份被人认真保管的记忆。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">故事里的游园在现实中存在吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>游园是故事内部的空间，但它使用的细节都很日常：旋转木马、糖画铺、摩天轮、闭园后的巡夜路线。这些场景来自我们对现实中游乐场的观察与整理，读者如果觉得眼熟，说明那些地方本来就值得被写下来。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">连载更新是什么节奏，会不会断更？<span class="plus">+</span></button>
+          <div class="faq-a"><p>目前按四季分章推进，每季收录若干独立片段。已上线的内容均可在章节书架中直接阅读，后续会继续补齐人物志与分章导读。你可以通过页面底部的订阅入口留下邮箱，有新章节时我们会通知。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">可以把故事分享给朋友或用在读书会上吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>欢迎分享页面链接用于非商业的阅读交流与读书会讨论。需要引用原文片段时，请注明出处《雅美的快乐游园小说梧桐匣子》。如需整章转载或改编，请先通过页面联系方式与我们沟通。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">搜索和筛选怎么用不了？<span class="plus">+</span></button>
+          <div class="faq-a"><p>搜索与标签筛选都在 browser 前端完成，输入关键词或点击标签后，章节卡片会即时过滤。如果关键词太具体没有结果，可以试试“摩天轮”“糖画”“木马”这类场景词，或直接切回“全部”标签浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2 id="ctaTitle">订阅游园来信，第一时间读到新章节</h2>
+        <p>每季开园前，我们会发出一封简短的来信，写明本季新章节、新增人物与导读建议。留个邮箱，梧桐匣子下一格亮起时，你不会错过。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅来信</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>雅美的快乐游园小说梧桐匣子</h4>
+        <p style="font-size:.9rem;color:#bfd6cd">一部关于游园、木匣与记忆的原创连载小说。以四季为章，写得慢，也读得慢。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">故事缘起</a></li>
+          <li><a href="#shelf">章节书架</a></li>
+          <li><a href="#chapters">分章导读</a></li>
+          <li><a href="#people">人物志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">订阅来信用</a></li>
+          <li><a href="#shelf">关键词搜索</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本页</h4>
+        <ul>
+          <li>更新于 2026 年 12 月</li>
+          <li>内容均为原创设定</li>
+          <li>欢迎进行非商业分享</li>
+          <li>引用请注明出处</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雅美的快乐游园小说梧桐匣子 · 原创游园故事站</span>
+      <span>关键词：梧桐匣子 · 游园小说 · 原创童话连载</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 820){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyMsg = document.createElement('div');
+  emptyMsg.className = 'empty';
+  emptyMsg.textContent = '没有找到匹配的游园章节，试试“旋转木马”“糖画”“夜场”这些场景词。';
+  var grid = document.getElementById('cardGrid');
+
+  function applyFilter(){
+    var activeChip = document.querySelector('.chip.active');
+    var tag = activeChip ? activeChip.dataset.tag : '全部';
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchTag = (tag === '全部') || (card.dataset.tag === tag);
+      var key = (card.dataset.key + ' ' + card.innerText).toLowerCase();
+      var matchQuery = !q || key.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!grid.contains(emptyMsg)) grid.appendChild(emptyMsg);
+    } else if(grid.contains(emptyMsg)){
+      grid.removeChild(emptyMsg);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞与收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = liked ? base + 1 : base;
+      btn.querySelector('span').textContent = num;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的游园书签' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffd7a0';
+      return;
+    }
+    formMsg.textContent = '订阅成功！下一季开园来信将发送至 ' + val;
+    formMsg.style.color = '#c7f0d8';
+    emailInput.value = '';
+    showToast('订阅成功，欢迎常来游园');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 滚动渐显
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // 导航高亮
+  var sections = ['top','about','shelf','chapters','people','faq'];
+  var navLinks = document.querySelectorAll('.site-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "雅美的快乐游园小说梧桐匣子",
+      "url": "https://example.com/",
+      "description": "雅美的快乐游园小说梧桐匣子，收录原创游园童话故事连载、人物档案与章节解读。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Book",
+      "name": "雅美的快乐游园小说梧桐匣子",
+      "alternateName": "梧桐匣子",
+      "author": {"@type": "Organization", "name": "梧桐匣子创作组"},
+      "inLanguage": "zh-CN",
+      "genre": "原创游园童话",
+      "datePublished": "2026-12-03",
+      "description": "一部以游园为舞台、以梧桐匣子为线索的原创连载小说，按四季分章讲述雅美与游园众人们的故事。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "《雅美的快乐游园小说梧桐匣子》从哪里开始读比较好？",
+          "acceptedAnswer": {"@type": "Answer", "text": "推荐从第一章《雨停在梧桐叶上》开始，它是整部游园小说的入口，也可以直接跳到第三章摩天轮记事独立阅读。"}
+        },
+        {
+          "@type": "Question",
+          "name": "梧桐匣子到底是什么，它有什么特别之处？",
+          "acceptedAnswer": {"@type": "Answer", "text": "梧桐匣子是故事中会记录游园的旧木匣，既是钥匙也是一册索引，翻开一层便亮起一段被遗忘的游园场景。"}
+        },
+        {
+          "@type": "Question",
+          "name": "故事里的游园在现实中存在吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "游园是故事内部空间，但细节取材于现实游乐场中的旋转木马、糖画铺、摩天轮等日常场景。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
